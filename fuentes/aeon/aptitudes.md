@@ -190,10 +190,11 @@ Se usan las habilidades de ciencia ficción del CCR, con estos cambios:
 
 - **Pilotaje** cubre cualquier vehículo, nave o maquinaria pesada: absorbe conducción, pilotaje de naves espaciales y manejo de maquinaria pesada.
 - **Latrocinio (larceny)** reúne abrir cerraduras y robar bolsillos.
-- **Geología** absorbe minería, y **cuidado de animales** absorbe montar.
-- **Saber mágico** desaparece: en Trinity no hay magia.
+- **Geología** absorbe minería, **cuidado de animales** absorbe montar y **física** absorbe astronomía.
+- **Arte (art)** sustituye a edición: crear obras (escribir, componer, pintar, diseñar, hacer cine). Interpretación sigue siendo actuar ante público.
+- Desaparecen **saber mágico** (en Trinity no hay magia), **soltura en gravedad cero** (queda como familiaridad o rasgo), **orientación** (la cubren percepción, supervivencia, pilotaje y el equipo) e **identificar** (pega en fantasía, no aquí).
 
-Si un descriptor da una de las habilidades absorbidas, da la nueva. Como permite el CCR (p. 24), tres descriptores cambian de habilidad: Descarado da iniciativa o latrocinio; Mecánico, ingeniería, manejo de sistemas o cibernética; Místico, saber psíquico o saber religioso. También están cuidado de animales y oficio, que dan algunos descriptores. Los rasgos de entrenamiento de Æon van aparte (ver «Opciones de orden» y «Opciones de Terra Firma»).
+Si un descriptor da una de las habilidades absorbidas, da la nueva. Como permite el CCR (p. 24), seis descriptores cambian de habilidad: Descarado da iniciativa o latrocinio; Mecánico, ingeniería, manejo de sistemas o cibernética; Místico, saber psíquico o saber religioso; Curioso, recabar información o percepción; Escéptico, percepción o reconocer intenciones; Creativo, interpretación o arte. Cuando un descriptor dice «o similar», vale cualquier habilidad de saber del mismo tipo: Estudioso, una de humanidades o ciencias; Inteligente, una de ciencias o técnica. También están cuidado de animales y oficio, que dan algunos descriptores. Los rasgos de entrenamiento de Æon van aparte (ver «Opciones de orden» y «Opciones de Terra Firma»).
 
 ### Psiones
 
@@ -1582,7 +1583,7 @@ Convertidos de los ejemplos de Æon. Las cifras salen de la tabla de arquetipos;
 - Se puede superar el tope de niveles de efecto aplicando niveles de Esfuerzo al efecto, que se pagan y limitan como Esfuerzo. Viene de C2, donde las opciones de una habilidad se compran con niveles de Esfuerzo.
 - Los niveles de efecto se pagan antes de tirar y se pierden si fallas, como el Esfuerzo de C2.
 - Terminología: la del glosario fijado del proyecto, como el creador de personajes (dificultar, recurso, cifra, de precio moderado). Los Edges de Æon se llaman rasgos, para no confundirlos con la Ventaja de las reservas.
-- Opciones de orden y rasgos (Prometheus Unbound, Terra Firma, Player's Guide, Nidavellir): las de habilidad de género se eligen en el rango 3 o 6; las de entrenamiento se pueden tomar como entrenamiento o como habilidad de género de rango 3; las de puntos de recurso siguen pagándose con puntos. Dejarse llevar (•••) y Cuanto más grandes son (••••) pasan al rango 6 por su coste y su efecto. Habilidades: las de ciencia ficción del CCR, con pilotaje único, latrocinio, geología con minería, cuidado de animales con montar y sin saber mágico; Descarado, Mecánico y Místico cambian de habilidad (ver «Habilidades»); los rasgos de entrenamiento de Æon van aparte.
+- Opciones de orden y rasgos (Prometheus Unbound, Terra Firma, Player's Guide, Nidavellir): las de habilidad de género se eligen en el rango 3 o 6; las de entrenamiento se pueden tomar como entrenamiento o como habilidad de género de rango 3; las de puntos de recurso siguen pagándose con puntos. Dejarse llevar (•••) y Cuanto más grandes son (••••) pasan al rango 6 por su coste y su efecto. Habilidades: las de ciencia ficción del CCR, con pilotaje único, latrocinio, geología con minería, cuidado de animales con montar, física con astronomía, y sin saber mágico, soltura en gravedad cero, orientación ni identificar, y arte en lugar de edición; Descarado, Mecánico, Místico, Curioso, Escéptico y Creativo cambian de habilidad (ver «Habilidades»); los rasgos de entrenamiento de Æon van aparte.
 
 ### Supuestos míos (revisar)
 
