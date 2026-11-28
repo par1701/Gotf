@@ -120,7 +120,7 @@ function hdr(){const home=location.hash!=='#guia'&&location.hash!=='#creador',st
 function applySetting(){if(!SETTINGS[S.setting])S.setting='gotf';if(APPLIED===S.setting)return false;APPLIED=S.setting;const st=SETTINGS[S.setting];
   try{localStorage.setItem('cy-setting',S.setting)}catch(e){}
   D=Object.assign({},DALL,{types:DALL.types.filter(t=>st.genre==='super'||(t.genre||'fantasy')===(st.tgen||st.genre)&&(!st.types||st.types.includes(t.en))),foci:st.nofoci?[]:st.aeon?DALL.foci.filter(f=>f.aeon):DALL.foci.filter(f=>(st.gotf&&!f.aeon||f.src==='CCR')&&(!f.genres||f.genres.includes(st.genre))),
-    descriptors:DALL.descriptors.filter(d=>st.gotf||d.src==='CCR'),species:DALL.species.filter(x=>(st.sgen||[st.genre]).includes(x.genre||'fantasy')&&(st.gotf||!/GotF/.test(x.ref||''))),genre:DALL.genre.filter(g=>(st.ggen||[st.genre]).includes(g.genre)&&!(st.nomagic&&g.magic))});
+    descriptors:DALL.descriptors.filter(d=>st.gotf||d.src==='CCR').map(d=>st.aeon&&(DALL.aeon_desc||{})[d.id]?Object.assign({},d,DALL.aeon_desc[d.id]):d),species:DALL.species.filter(x=>(st.sgen||[st.genre]).includes(x.genre||'fantasy')&&(st.gotf||!/GotF/.test(x.ref||''))),genre:DALL.genre.filter(g=>(st.ggen||[st.genre]).includes(g.genre)&&!(st.nomagic&&g.magic))});
   SK={};DALL[st.skills].forEach(k=>SK[k]=DALL.skills_es[k]);if(st.aeon)DALL.genre.filter(g=>g.train).forEach(g=>SK[g.en]=g.es);
   hdr();
   $('#setsel').innerHTML=Object.entries(SETTINGS).map(([k,v])=>`<option value="${k}" ${k===S.setting?'selected':''}>${esc(v.n)}</option>`).join('');
