@@ -134,5 +134,12 @@ data['bg_gotf']=json.load(open('/home/claude/gotf/bg_gotf.json'))
 AE=json.load(open(G+'../aeon/aeon.json'))
 data['foci']+=AE['foci'];data['genre']+=AE['genre']
 data['aeon']={k:AE[k] for k in AE if k not in ('foci','genre')}
+# habilidades de Æon: las de CF del CCR, con pilotaje que absorbe conducción, naves espaciales y maquinaria pesada,
+# y latrocinio que reúne abrir cerraduras y robar bolsillos; más las de descriptores del CCR que faltaban
+import unicodedata
+data['skills_es']['larceny']='latrocinio'
+AEMAP={'driving':'piloting','piloting spacecraft':'piloting','heavy equipment operation':'piloting','lockpicking':'larceny','pickpocketing':'larceny'}
+data['skills_aeon']=sorted([k for k in data['skills_sf'] if k not in AEMAP]+['larceny','animal care','skilled trade'],key=lambda k:unicodedata.normalize('NFD',data['skills_es'][k]))
+data['skills_aeon_map']=AEMAP
 json.dump(data,open('/home/claude/site/data.json','w'),ensure_ascii=False,separators=(',',':'))
 print(data['stats'], os.path.getsize('/home/claude/site/data.json'))

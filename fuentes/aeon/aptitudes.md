@@ -184,6 +184,15 @@ Se usan los tipos de ciencia ficción dura y de space opera, salvo Psiónico (Ps
 
 El tipo Psiónico queda fuera porque sus habilidades duplican las de los focos psíquicos. Androide queda fuera porque en esta época no hay androides jugables.
 
+### Habilidades
+
+Se usan las habilidades de ciencia ficción del CCR, con dos cambios:
+
+- **Pilotaje** cubre cualquier vehículo, nave o maquinaria pesada: absorbe conducción, pilotaje de naves espaciales y manejo de maquinaria pesada.
+- **Latrocinio (larceny)** reúne abrir cerraduras y robar bolsillos.
+
+Si un descriptor da una de las habilidades absorbidas, da la nueva. También están cuidado de animales y oficio, que dan algunos descriptores. Los rasgos de entrenamiento de Æon van aparte (ver «Opciones de orden» y «Opciones de Terra Firma»).
+
 ### Psiones
 
 - **Psion:** su foco es el de su Aptitud. Es la única forma de tener poderes psíquicos.
@@ -1571,7 +1580,7 @@ Convertidos de los ejemplos de Æon. Las cifras salen de la tabla de arquetipos;
 - Se puede superar el tope de niveles de efecto aplicando niveles de Esfuerzo al efecto, que se pagan y limitan como Esfuerzo. Viene de C2, donde las opciones de una habilidad se compran con niveles de Esfuerzo.
 - Los niveles de efecto se pagan antes de tirar y se pierden si fallas, como el Esfuerzo de C2.
 - Terminología: la del glosario fijado del proyecto, como el creador de personajes (dificultar, recurso, cifra, de precio moderado). Los Edges de Æon se llaman rasgos, para no confundirlos con la Ventaja de las reservas.
-- Opciones de orden y rasgos (Prometheus Unbound, Terra Firma, Player's Guide, Nidavellir): las de habilidad de género se eligen en el rango 3 o 6; las de entrenamiento se pueden tomar como entrenamiento o como habilidad de género de rango 3; las de puntos de recurso siguen pagándose con puntos. Dejarse llevar (•••) y Cuanto más grandes son (••••) pasan al rango 6 por su coste y su efecto. Habilidades: las de ciencia ficción del CCR, sin cambios; los rasgos de entrenamiento de Æon van aparte.
+- Opciones de orden y rasgos (Prometheus Unbound, Terra Firma, Player's Guide, Nidavellir): las de habilidad de género se eligen en el rango 3 o 6; las de entrenamiento se pueden tomar como entrenamiento o como habilidad de género de rango 3; las de puntos de recurso siguen pagándose con puntos. Dejarse llevar (•••) y Cuanto más grandes son (••••) pasan al rango 6 por su coste y su efecto. Habilidades: las de ciencia ficción del CCR, con pilotaje único y latrocinio (ver «Habilidades»); los rasgos de entrenamiento de Æon van aparte.
 
 ### Supuestos míos (revisar)
 
