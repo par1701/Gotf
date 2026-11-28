@@ -138,9 +138,13 @@ data['aeon']={k:AE[k] for k in AE if k not in ('foci','genre')}
 # y latrocinio que reúne abrir cerraduras y robar bolsillos; más las de descriptores del CCR que faltaban
 import unicodedata
 data['skills_es']['larceny']='latrocinio'
-AEMAP={'driving':'piloting','piloting spacecraft':'piloting','heavy equipment operation':'piloting','lockpicking':'larceny','pickpocketing':'larceny','mining':'geology','riding':'animal care'}
-data['skills_aeon']=sorted([k for k in data['skills_sf'] if k not in AEMAP and k!='magic lore']+['larceny','animal care','skilled trade'],key=lambda k:unicodedata.normalize('NFD',data['skills_es'][k]))
+AEMAP={'driving':'piloting','piloting spacecraft':'piloting','heavy equipment operation':'piloting','lockpicking':'larceny','pickpocketing':'larceny','mining':'geology','riding':'animal care','astronomy':'physics'}
+data['skills_aeon']=sorted([k for k in data['skills_sf'] if k not in AEMAP and k not in ('magic lore','zero-g fluency','navigation')]+['larceny','animal care','skilled trade'],key=lambda k:unicodedata.normalize('NFD',data['skills_es'][k]))
 data['skills_aeon_map']=AEMAP
+data['desc_similar']={
+ 'desc-bookish':['history','philosophy','psychology','religious lore','psychic lore','magic lore','astronomy','physics','biology','chemistry','geology','mathematics'],
+ 'desc-intelligent':['chemistry','engineering','mathematics','biology','physics','astronomy','geology','cybernetics','forensics']}
+assert all(k in data['skills_es'] for v in data['desc_similar'].values() for k in v)
 data['aeon_desc']={
  'desc-brash':{'skills_en':'Trained in initiative or larceny','skills_es':'Entrenado en iniciativa (initiative) o latrocinio (larceny)'},
  'desc-mechanical':{'skills_en':'Trained in engineering, systems operation, or cybernetics','skills_es':'Entrenado en ingeniería (engineering), manejo de sistemas (systems operation) o cibernética (cybernetics)'},

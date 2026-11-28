@@ -365,7 +365,7 @@ let SK={};
 const skEs=k=>{const es=(D&&D.skills_es[k])||SK[k];return es?`${es} (${k})`:k};
 const NUM={one:1,two:2,three:3,four:4,five:5,an:1,a:1};
 const ADV=[['pools','Aumentar capacidades: +4 a las reservas'],['edge','Hacia la perfección: +1 a una Ventaja'],['effort','Esfuerzo extra: +1 al Esfuerzo'],['skill','Habilidad: entrenarte (o especializarte) en una habilidad'],['o-recovery','Otro: +2 a las recuperaciones'],['o-focus','Otro: otra habilidad de foco'],['o-armor','Otro: usar libremente todas las armaduras'],['o-weapons','Otro: usar libremente todas las armas'],['o-genre','Otro: otra habilidad de género (rango 3 o más)'],['aux','Modo auxiliar: la fila 1 de un Modo de otra Aptitud']];
-function descSkills(d){ if(!d)return[];const s=d.skills_en||'';const m=s.match(/Trained in (.*)/);if(!m)return[];const l=m[1].replace(/, or similar/,'').split(/, or |, | or /).map(x=>x.trim()).filter(Boolean);return ST().aeon?[...new Set(l.map(k=>(DALL.skills_aeon_map||{})[k]||k))]:l}
+function descSkills(d){ if(!d)return[];const s=d.skills_en||'';const m=s.match(/Trained in (.*)/);if(!m)return[];let l=m[1].replace(/, or similar/,'').split(/, or |, | or /).map(x=>x.trim()).filter(Boolean);if(/or similar/.test(s))l=l.concat(((DALL.desc_similar||{})[d.id]||[]).filter(k=>k in SK||(DALL.skills_aeon_map||{})[k] in SK&&ST().aeon));if(ST().aeon)l=l.map(k=>(DALL.skills_aeon_map||{})[k]||k);return [...new Set(l)]}
 const advDone=r=>{const a=S.adv[r]||{};return [0,1,2,3].every(i=>a['s'+i])};
 const tierFrom=()=>{let t=1;while(t<6&&advDone(t))t++;return t};
 function advList(){const out=[];for(let r=1;r<=+S.tier;r++){const a=S.adv[r]||{};for(let i=0;i<(r<+S.tier?4:3);i++){const v=a['s'+i];if(v)out.push({r,i,k:v,a})}}return out}
