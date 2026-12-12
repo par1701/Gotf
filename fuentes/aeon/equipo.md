@@ -469,16 +469,30 @@ Fuera de Nippon se ven peligrosos y los usan sobre todo criminales y agentes enc
 
 ## Transporte
 
-C2 no trae reglas de vehículos. Uso las del Cypher System Rulebook anterior: un vehículo tiene un nivel, los ataques contra él o sus sistemas van contra ese nivel, y en combate solo entre vehículos se comparan niveles.
+Las reglas de vehículos de C2 están en la *Cypher GM's Guide* (capítulo 4, pp. 79–84), y son las que se usan aquí. Un vehículo es un objeto o, si es grande, varios: cada parte se ataca y se daña por separado. Lo que sigue en Æon (manejo, velocidad, biotech) se mantiene encima.
 
 ### Reglas de vehículos
 
-- **Nivel:** Tamaño + 2 + Blindaje.
+- **Nivel:** Tamaño + 2. El blindaje de Æon no sube el nivel: es **Armadura**, la regla opcional de la guía para vehículos militares (p. 82), y resta directamente del daño que recibe cada parte. Una o dos de Armadura ya pesan mucho.
+- **Partes:** cuerpo (casco o chasis; los grandes tienen varios), control, motor, armas, ordenador y, en algunas naves, escudos. Cada parte tiene el nivel del vehículo salvo que se diga otra cosa. El atacante elige la parte; si no, ataca al cuerpo.
+  - **Daño:** como a un objeto (CCR, p. 300): la parte resta del daño su nivel y su Armadura, y el resto le baja el nivel. A 0 queda rota; si después recibe tanto daño como su nivel original, queda destruida.
+  - **Cuerpo:** roto, el vehículo no funciona y, si se movía, queda fuera de control; quien va dentro hace una tarea de Potencia de dificultad 5: si falla, herida moderada; si acierta, leve. Destruido, el vehículo queda destruido y quien va dentro sufre una herida grave. Con varios cuerpos hay que destruirlos todos, aunque perder uno suele dejarlo inservible.
+  - **Control:** roto, el vehículo queda fuera de control y el piloto no puede maniobrar ni defenderse. Si tiene varios, perder uno dificulta el control 2 pasos.
+  - **Motor:** roto, el vehículo no se mueve; si iba en marcha, queda fuera de control.
+  - **Armas:** las principales tienen el nivel del vehículo y las secundarias, uno o dos menos. Rota, el arma no dispara; un artillero en torreta hace la misma tarea de Potencia de dificultad 5 que con el cuerpo.
+  - **Ordenador:** el de puntería facilita los ataques del vehículo. Roto, pierde su función, y si es el soporte vital puede ser mortal.
+  - **Escudos:** hay que romperlos antes de atacar cualquier otra parte. Los sistemas noéticos que dificultan los ataques siguen funcionando como dice cada nave.
+- **Atacar un vehículo:** la dificultad es el nivel del piloto, no el del vehículo; si lo lleva una SI, se trata como una criatura de su nivel. El piloto se defiende con su pilotaje, como al esquivar. Atacar a alguien expuesto dentro usa su nivel, dificultado 1 o 2 pasos por la velocidad y la cobertura.
+- **Armas montadas:** en manos de un PJ, contra personas usan su perfil de la sección de armas con +4 de daño, como las pesadas; contra un vehículo, ese mismo daño contra la parte. Las de un PNJ hieren a los PJ según el nivel del arma; contra otro vehículo hacen el daño del perfil +4 \[Adaptación\].
+- **Maniobras:** pilotar en condiciones normales es rutina. Esquivar un obstáculo, dificultad 4 (1 o 2 pasos más fácil si va despacio, más difícil si va rápido); colarse por un hueco justo a velocidad media o mayor, 5; un giro muy cerrado, 4; sacarle más velocidad, 5; frenar en seco, 4.
+- **Fuera de control:** va adonde decida el DJ y puede estrellarse. El piloto tiene una tarea de dificultad 6 en su siguiente acción para recuperarlo; si falla, se estrella o vuelca.
+- **Choques:** evitarlo es la tarea de esquivar un obstáculo, dificultada 1 paso si está fuera de control, 2 si es contra otro vehículo en marcha y 3 si ese vehículo busca el choque. El que se estrella rompe una parte, a elección del DJ.
+- **Actuar dentro:** como mucho se dificulta 1 paso, y solo si el movimiento afecta a lo que haces (disparar por la ventanilla, curar a alguien en marcha). Pilotar no se dificulta por la velocidad salvo fuera de control.
 - **Manejo:** el Manejo de Æon más su etiqueta Maniobrable, convertidos como las Mejoras. Lo que da un + facilita 1 o 2 pasos pilotar y disparar sus armas; lo que da un −, los dificulta.
 - **Velocidad:** la Escala de velocidad de Æon, donde un humano es 1. En una persecución, cada punto de diferencia facilita u dificulta 1 paso.
 - **Velocidad espacial:** entre corchetes, en la tabla de abajo.
-- **Combate entre vehículos:** como en el Cypher System Rulebook. Si el tuyo es de nivel mayor, tus ataques y defensas se facilitan tantos pasos como la diferencia; si es menor, se dificultan. Apuntar a un sistema dificulta el ataque: armas 2 pasos, defensas 2, motor 3, maniobra 2, núcleo 5 (destruye el vehículo).
-- **Armas montadas:** contra personas usan su perfil de la sección de armas con +4 de daño, como las pesadas; contra vehículos, la comparación de niveles.
+- **Daños y entorno:** una brecha en una nave le hace perder atmósfera; muchas pueden sellar la sección dañada, pero alguien tiene que hacerlo o lo hace el ordenador.
+- **Naves enormes:** un portanaves o una nave de kilómetros es más un lugar que un vehículo; se juega como escenario, con intrusiones, más que con estas reglas.
 - **Conducción autónoma:** todos llevan una SI que conduce sola en condiciones normales como un piloto de nivel 2, y obedece las leyes de tráfico salvo para evitar daños. Fuerzas de emergencia, militares, espías y algunas bandas tienen códigos para anularla.
 - **Biotech:** formateado, el manejo se facilita 1 paso más; los marcados con Ψ en la tabla ya lo incluyen y sin formatear pierden ese paso.
   - Tolerancia: 2 en tierra, agua y aire; 3 en el espacio.
@@ -518,17 +532,17 @@ C2 no trae reglas de vehículos. Uso las del Cypher System Rulebook anterior: un
 | Hovermoto | 3 | Facilitado 1 | 4 | Aerodeslizador; dos plazas | Muy caro |
 | Motocicleta | 3 | Facilitado 1 | 4 | Con ruedas | Caro |
 | Moto andadora Orgotek Formica | 3 | Facilitado 1 | 4 | Seis patas, todoterreno, 170 km/h; Ψ (Tolerancia 2) | Caro |
-| Transporte blindado (APC) | 6 | Dificultado 1 | 3 | Blindaje 2; cuatro en cabina y 16 soldados detrás; carabina láser | Exorbitante |
+| Transporte blindado (APC) | 4 | Dificultado 1 | 3 | Armadura 2; cuatro en cabina y 16 soldados detrás; carabina láser | Exorbitante |
 | Todoterreno (ATV) | 4 | Facilitado 1 | 3 | Seis patas, carga; Ψ (Tolerancia 2) | Muy caro |
-| Vehículo de exploración (HEV) | 5 | — | 3 | Blindaje 1; orugas; soporte vital para ocho | Exorbitante |
+| Vehículo de exploración (HEV) | 4 | — | 3 | Armadura 1; orugas; soporte vital para ocho | Exorbitante |
 | Camión mediano | 4 | — | 4 | Carga | Muy caro |
 | Turismo | 4 | — | 3 | De dos a seis plazas | Caro |
 | Deslizador (Skimmer) normal o descapotable | 4 | — | 4 | Aerodeslizador; cuatro plazas | Muy caro |
-| Deslizador de asalto | 6 | Dificultado 1 | 4 | Blindaje 2; piloto, artillero y dos soldados; torreta con carabina láser | Exorbitante, con respaldo |
-| Deslizador blindado ligero (LAV) | 5 | — | 4 | Blindaje 1; patrulla policial para ocho; carabina láser | Exorbitante |
+| Deslizador de asalto | 4 | Dificultado 1 | 4 | Armadura 2; piloto, artillero y dos soldados; torreta con carabina láser | Exorbitante, con respaldo |
+| Deslizador blindado ligero (LAV) | 4 | — | 4 | Armadura 1; patrulla policial para ocho; carabina láser | Exorbitante |
 | Deslizador de lujo | 4 | — | 4 | Antirrobo; seis plazas, o limusina con carga | Exorbitante |
 | Camión de carga | 5 | — | 4 | Carga 2 | Exorbitante, con respaldo |
-| Camión de carga armado | 6 | Dificultado 1 | 4 | Blindaje 1; carga 2; cañón de bobinas | Exorbitante, con respaldo |
+| Camión de carga armado | 5 | Dificultado 1 | 4 | Armadura 1; carga 2; cañón de bobinas | Exorbitante, con respaldo |
 
 El transporte habitual es el tren y las cápsulas maglev automáticas, que solo circulan por carreteras conductoras. Solo una cuarta parte de los adultos tiene vehículo.
 
@@ -538,16 +552,16 @@ El transporte habitual es el tren y las cápsulas maglev automáticas, que solo 
 | --- | --- | --- | --- | --- | --- |
 | Submarino de exploración | 4 | Dificultado 1 | 3 | Sumergible; cañón de bobinas | Exorbitante |
 | Submarino volador | 4 | — | 5 | Complejo; triplíbico | Exorbitante, con respaldo |
-| Hidroala pequeño | 4 | — | 4 | Cabina para cuatro; versión militar con blindaje 1 y un arma, una categoría más cara | Muy caro |
-| Submarino militar biotech | 6 | — | 5 | Blindaje 1; supercavitación; cañón de bobinas; Ψ (Tolerancia 2) | Exorbitante, con respaldo |
-| Submarino de transporte | 7 | Dificultado 1 | 3 | Blindaje 1; tripulación de 3 a 10; cañón de bobinas | Exorbitante, con respaldo |
+| Hidroala pequeño | 4 | — | 4 | Cabina para cuatro; versión militar con armadura 1 y un arma, una categoría más cara | Muy caro |
+| Submarino militar biotech | 5 | — | 5 | Armadura 1; supercavitación; cañón de bobinas; Ψ (Tolerancia 2) | Exorbitante, con respaldo |
+| Submarino de transporte | 6 | Dificultado 1 | 3 | Armadura 1; tripulación de 3 a 10; cañón de bobinas | Exorbitante, con respaldo |
 
 ### Vehículos aéreos
 
 | Vehículo | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
 | VTOL privado | 4 | — | 5 | Despegue vertical; carga | Exorbitante |
-| Transporte militar | 6 | Dificultado 1 | 5 | Blindaje 1; dos módulos de 40 soldados; cañón de bobinas | Exorbitante, con respaldo |
+| Transporte militar | 5 | Dificultado 1 | 5 | Armadura 1; dos módulos de 40 soldados; cañón de bobinas | Exorbitante, con respaldo |
 | Avión de pasajeros | 5 | Dificultado 1 | 5 | 200 pasajeros | Exorbitante, con respaldo |
 | Bioglobo qin (Bioblimp) | 5 | — | 4 | Vivo; habla y obedece; formateado, un psion le habla a su alcance de Sintonía; Ψ (Tolerancia 2) | Muy caro |
 | Avión suborbital | 6 | Dificultado 1 | 6 | Complejo; 1000 pasajeros; Nueva York–Sídney en dos horas | Exorbitante, con respaldo |
@@ -556,16 +570,16 @@ El transporte habitual es el tren y las cápsulas maglev automáticas, que solo 
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Caza híbrido (Bakuhatsu E-15) | 5 | Facilitado 1 | 6 / \[4\] | Blindaje 1; piloto y artillero; carabina láser y lanzamisiles | Exorbitante, con respaldo |
+| Caza híbrido (Bakuhatsu E-15) | 4 | Facilitado 1 | 6 / \[4\] | Armadura 1; piloto y artillero; carabina láser y lanzamisiles | Exorbitante, con respaldo |
 | Caza biotech Orgotek Locust | 5 | Facilitado 2 | 6 / \[4\] | Un piloto-artillero; si cae, lo mantiene con vida una semana; carabina láser, cañón de bobinas y lanzamisiles; Ψ (Tolerancia 3) | Exorbitante, con respaldo |
-| Cápsula de viaje | 5 | Facilitado 1 | \[2\] | Blindaje 1; brazos robóticos para mantenimiento | Exorbitante |
+| Cápsula de viaje | 4 | Facilitado 1 | \[2\] | Armadura 1; brazos robóticos para mantenimiento | Exorbitante |
 | Transporte híbrido | 5 | — | 6 / \[3\] | 20 pasajeros y tres tripulantes | Exorbitante |
 | Lanzadera de pasajeros | 5 | — | 6 / \[4\] | De 150 a 200 pasajeros de lujo | Exorbitante, con respaldo |
-| Elevador militar (MEL) | 7 | — | 6 / \[4\] | Blindaje 2; piloto, copiloto y artillero; 5000 m³ de carga; cañón de bobinas | Exorbitante, con respaldo |
-| Transporte espacial | 6 | Dificultado 1 | \[4\] | Blindaje 1; sin armas; versión minera con herramientas y más tripulación | Exorbitante |
-| Fragata de asalto Orgotek Scarab | 8 | — | 6 / \[5\] | Blindaje 2; 80 m; aterriza; 16 tripulantes y dos Locust; carabina láser y cañón de bobinas; Ψ, cada sistema aparte (Tolerancia 3) | Exorbitante, con respaldo |
-| Fragata comercial | 8 | Dificultado 1 | \[5\] | Blindaje 1; carga 4; carabina láser | Exorbitante, con respaldo |
-| Fragata | 9 | Dificultado 1 | \[5\] | Blindaje 2; de 200 a 400 m; al menos 10 tripulantes; carabina láser y cañón de bobinas | Exorbitante, con respaldo |
+| Elevador militar (MEL) | 5 | — | 6 / \[4\] | Armadura 2; piloto, copiloto y artillero; 5000 m³ de carga; cañón de bobinas | Exorbitante, con respaldo |
+| Transporte espacial | 5 | Dificultado 1 | \[4\] | Armadura 1; sin armas; versión minera con herramientas y más tripulación | Exorbitante |
+| Fragata de asalto Orgotek Scarab | 6 | — | 6 / \[5\] | Armadura 2; 80 m; aterriza; 16 tripulantes y dos Locust; carabina láser y cañón de bobinas; Ψ, cada sistema aparte (Tolerancia 3) | Exorbitante, con respaldo |
+| Fragata comercial | 7 | Dificultado 1 | \[5\] | Armadura 1; carga 4; carabina láser | Exorbitante, con respaldo |
+| Fragata | 7 | Dificultado 1 | \[5\] | Armadura 2; de 200 a 400 m; al menos 10 tripulantes; carabina láser y cañón de bobinas | Exorbitante, con respaldo |
 | Carguero | 9 | Dificultado 1 | \[4\] | Hasta un kilómetro; no entra en atmósfera; hasta 20 000 colonos; carabina láser y lanzamisiles | Exorbitante, con respaldo |
 | Nave de salto Leviatán | 9 | Dificultado 1 | \[4\] | Tesser; robots de reparación; miles de pasajeros, cuatro hangares de cazas; carabina láser; Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 
@@ -586,7 +600,7 @@ Para saltar, un Leviatán necesita un clarividente en una cápsula ARES formatea
 
 Un dron lo controla alguien a distancia y un robot actúa solo, pero con una SI cualquier dron puede actuar solo. En C2 se tratan como seguidores, igual que el auton y el robot sirviente del reglamento: ayudan a su dueño (facilitan 1 paso la tarea) o actúan por su cuenta.
 
-- **Nivel:** 1 si es diminuto o pequeño, 2 si es mediano o grande, 3 si es de tamaño 0 y 4 si es de tamaño 1; más su Blindaje.
+- **Nivel:** 1 si es diminuto o pequeño, 2 si es mediano o grande, 3 si es de tamaño 0 y 4 si es de tamaño 1. Su blindaje es Armadura, como la de un PNJ, y no sube el nivel.
 - **Fuerte (Strong):** sus tareas de fuerza son un nivel más altas. Solo desde tamaño mediano.
 - **Armas:** solo las que no sean más grandes que el dron, y un punto de Armamento como mucho. Llevar un dron armado sin autorización es un delito grave.
 - **Otros límites:** sin astrogación completa ni vuelo híbrido; la astrogación limitada exige tamaño grande; el blindaje, tamaño grande o mayor. Los diminutos no pasan de velocidad 2. Con carga, llevan cosas de un tamaño menos.
@@ -598,8 +612,8 @@ Un dron lo controla alguien a distancia y un robot actúa solo, pero con una SI 
 | Dron volador | 1 | Facilitado 1 | 4 | Cuadricóptero con prismáticos mejorados y micrófono direccional; la policía lo arma con táser o pistola sónica | De precio moderado |
 | Dron volador grande | 3 | — | 5 | Casi silencioso, sigiloso, con camuflaje, micrófono parabólico y láser; puede llevar dos armas pagando aparte | Muy caro |
 | Dron de servicio | 3 | Dificultado 1 | 2 | Humanoide de 1,5 m; fuerte; tareas domésticas y paquetes de tamaño grande; el de carga pesada es de tamaño 1 | De precio moderado |
-| Dron de defensa | 6 | — | 3 | Cangrejo de seis patas y dos brazos; blindaje 2; fuerte; carabina sónica y carabina láser o cañón de bobinas | Muy caro |
-| Dron policial | 5 | — | 2 | Maniquí humanoide; blindaje 1; se autorrepara; táser | Caro |
+| Dron de defensa | 4 | — | 3 | Cangrejo de seis patas y dos brazos; armadura 2; fuerte; carabina sónica y carabina láser o cañón de bobinas | Muy caro |
+| Dron policial | 4 | — | 2 | Maniquí humanoide; armadura 1; se autorrepara; táser | Caro |
 
 ## Equipo de las órdenes (Prometheus Unbound)
 
@@ -639,7 +653,7 @@ El capítulo 10 de *Prometheus Unbound* (Technology, págs. 173–193), pasado c
 | Motor de tango (Tango Engine) | Dos usuarios crean un tapiz noético que se siente real y reemplaza el medio noético local. Un escaneo de Psicolocalización a distancia se dificulta 2 pasos y, si falla, lo toma por auténtico | Ψ, pequeño | 2 (guía), 1 (seguidor) | Muy caro |
 | Prótesis de memoria de trabajo (Working Memory Prosthesis) | Nódulo tras la oreja que da memoria perfecta: entrenado en recordar lo visto y oído. Al quitártelo, las tareas mentales se dificultan 1 paso unas 12 horas | Ψ, diminuto | 1 | Caro |
 
-**Mini nave de salto Manta (Manta Mini Jump Ship).** Nivel 7. Manejo dificultado 1 (2 sin formatear). Velocidad 6 / \[3\]. Blindaje 1, carga 2, compleja, tripulación necesaria −2 (cinco, con el navegante clarividente), híbrida, robots de reparación, Tesser, propulsores 2. Carabina láser. Doce pasajeros; también opera bajo el agua. Ψ (Tolerancia 3). Exorbitante, con respaldo; experimental: solo ISRA y la Æon Trinity.
+**Mini nave de salto Manta (Manta Mini Jump Ship).** Nivel 6. Manejo dificultado 1 (2 sin formatear). Velocidad 6 / \[3\]. Armadura 1, carga 2, compleja, tripulación necesaria −2 (cinco, con el navegante clarividente), híbrida, robots de reparación, Tesser, propulsores 2. Carabina láser. Doce pasajeros; también opera bajo el agua. Ψ (Tolerancia 3). Exorbitante, con respaldo; experimental: solo ISRA y la Æon Trinity.
 
 ### Las Legiones
 
@@ -660,8 +674,8 @@ Las fuerzas especiales consiguen piezas no reglamentarias con más facilidad. Lo
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
 | Lanzadera Tiburón de Puntas Negras (Black-Tipped Shark) | 4 | — | 6 / \[4\] | Híbrida; sigilosa 2; carga 1; tres tripulantes y 14 pasajeros; cañón de bobinas; Ψ (Tolerancia 3). En el espacio profundo no la ven el radar ni la vista; con el sumidero de calor, tampoco los sensores térmicos ni las armas que buscan calor, pero su velocidad espacial baja a \[2\] | Exorbitante; solo las Legiones |
-| Caza de ataque Viuda Negra (Black Widow) | 5 | Facilitado 1 | 6 / \[4\] | Blindaje 1; híbrido; sigiloso 2; piloto y oficial de armas; cañón de bobinas y lanzamisiles; Ψ (Tolerancia 3). Disparar delata su presencia | Exorbitante, con respaldo; solo las Legiones |
-| Corbeta clase Chiba | 6 | — | \[5\] | Blindaje 1; 42 m; astrogación; carga 1; 10 tripulantes; robots de reparación; propulsores 2; cañón de bobinas y carabina láser. La versión de exportación necesita 17 tripulantes, no lleva robots de reparación y es solo exorbitante | Exorbitante, con respaldo |
+| Caza de ataque Viuda Negra (Black Widow) | 4 | Facilitado 1 | 6 / \[4\] | Armadura 1; híbrido; sigiloso 2; piloto y oficial de armas; cañón de bobinas y lanzamisiles; Ψ (Tolerancia 3). Disparar delata su presencia | Exorbitante, con respaldo; solo las Legiones |
+| Corbeta clase Chiba | 5 | — | \[5\] | Armadura 1; 42 m; astrogación; carga 1; 10 tripulantes; robots de reparación; propulsores 2; cañón de bobinas y carabina láser. La versión de exportación necesita 17 tripulantes, no lleva robots de reparación y es solo exorbitante | Exorbitante, con respaldo |
 
 ### Ministerio de Asuntos Noéticos
 
@@ -701,7 +715,7 @@ La BioVARG Arma Secreta y su látigo de enredadera están en la sección de VARG
 
 En la estación Project Plain Site, la EMM, el manto visual y el CIF solo funcionan de dos en dos, con un reactor de fusión propio.
 
-**Knowbus de Orgotek.** Autobús del programa Knowledge in Motion. Nivel 6. Manejo dificultado 1. Blindaje 2, carga 1, ordenador, rápido, ruedas. Seis instructores de tripulación y dos miembros de Psi Orgotek de seguridad, que formatean sus carabinas de red. Hardtech. Exorbitante. El libro no da su velocidad.
+**Knowbus de Orgotek.** Autobús del programa Knowledge in Motion. Nivel 4. Manejo dificultado 1. Armadura 2, carga 1, ordenador, rápido, ruedas. Seis instructores de tripulación y dos miembros de Psi Orgotek de seguridad, que formatean sus carabinas de red. Hardtech. Exorbitante. El libro no da su velocidad.
 
 ### Upeo wa Macho
 
@@ -718,8 +732,8 @@ Etiqueta nueva de vehículo, **Sistema noético (2 o 3):** el vehículo reproduc
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Crucero ligero clase Karwe | 7 | Facilitado 1 | \[5\] | Blindaje 1; astrogación; carga 1; compleja; tripulación necesaria −3; propulsores 2; armamento 2: carabina láser y lanzamisiles; casco teleportacional Mark II. Sistema noético 3 (escudo espacial): con él activo, los ataques contra la nave, embestidas y abordajes incluidos, se dificultan 2 pasos. Ψ (Tolerancia 3). La versión vendida a la Æon Trinity no tiene ni el sistema noético ni el casco Mark II, tiene carga 2 y es solo exorbitante, con respaldo | Exorbitante, con respaldo |
-| Nave colonia clase Nyangumi | 9 | Dificultado 1 | \[3\] | Blindaje 1; astrogación; carga 5; compleja; robots de reparación; sin armas. Variante Mkulima: 400 000 colonos; variante Shamba: lo necesario para fundar su colonia. Van en parejas, escoltadas por fragatas Chui. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Crucero ligero clase Karwe | 6 | Facilitado 1 | \[5\] | Armadura 1; astrogación; carga 1; compleja; tripulación necesaria −3; propulsores 2; armamento 2: carabina láser y lanzamisiles; casco teleportacional Mark II. Sistema noético 3 (escudo espacial): con él activo, los ataques contra la nave, embestidas y abordajes incluidos, se dificultan 2 pasos. Ψ (Tolerancia 3). La versión vendida a la Æon Trinity no tiene ni el sistema noético ni el casco Mark II, tiene carga 2 y es solo exorbitante, con respaldo | Exorbitante, con respaldo |
+| Nave colonia clase Nyangumi | 8 | Dificultado 1 | \[3\] | Armadura 1; astrogación; carga 5; compleja; robots de reparación; sin armas. Variante Mkulima: 400 000 colonos; variante Shamba: lo necesario para fundar su colonia. Van en parejas, escoltadas por fragatas Chui. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 
 La BioVARG Diata está en la sección de VARG.
 
@@ -797,10 +811,10 @@ Etiquetas nuevas de dron:
 | --- | --- | --- | --- | --- | --- | --- |
 | Dron insecto (Bug Drone) | 1 | Facilitado 2 | 2 | Vuela; imita un insecto de la zona | 2 | De precio moderado |
 | Dron de operaciones (Operations Drone) | 2 | — | 4 | Libélula del tamaño de un gato con brazos; vuela; carga; rápido 2; largo alcance; herramientas. Entrega paquetes, da primeros auxilios o repara. Versión sigilosa con la etiqueta Espionaje, muy cara | 2 | Caro |
-| Subdron (Subdrone) | 4 | — | 3 | Blindaje 1; sumergible; largo alcance; herramientas. Versión de defensa con cañón láser, muy cara | 2 | Caro |
+| Subdron (Subdrone) | 3 | — | 3 | Armadura 1; sumergible; largo alcance; herramientas. Versión de defensa con cañón láser, muy cara | 2 | Caro |
 | Teledron (Teledrone) | 3 | — | 2 | Humanoide delgado que puede imitar tus rasgos; todoterreno; carga; herramientas. Se alquila en muchas ciudades | 2 | De precio moderado |
 | Biodoble (Biodecoy) | 4 | — | 2 | Humanoide; señuelo; todoterreno; herramientas | 1 | Caro |
-| Biovigilante (Bioguard) | 5 | — | 3 | Blindaje 1; fuerte; todoterreno; aturdidor y rifle láser | 1 | Exorbitante |
+| Biovigilante (Bioguard) | 4 | — | 3 | Armadura 1; fuerte; todoterreno; aturdidor y rifle láser | 1 | Exorbitante |
 
 ### Vehículos biotech
 
@@ -812,13 +826,13 @@ Etiquetas nuevas de vehículo:
 | Vehículo | Nivel | Manejo | Velocidad | Notas | Tolerancia | Precio |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mochila alada (Wingpack) | 2 | Facilitado 1 | 4 | Criatura con alas de murciélago de 6 m. Su telekinesis te deja caer de cualquier altura sin daño. Llevas un objeto de tamaño 0; puedes aterrizar con otra persona, pero no volar con ella. Solo funciona formateada. Compacta; supraciencia 1 | 2 | Muy caro |
-| Acuacápsula (Aquapod) | 4 | — | 3 | Blindaje 1; sumergible; herramientas; cañón láser. Brazos asistidos: Potencia facilitada 1 paso. Plegada, tamaño 0 | 2 | Muy caro |
+| Acuacápsula (Aquapod) | 3 | — | 3 | Armadura 1; sumergible; herramientas; cañón láser. Brazos asistidos: Potencia facilitada 1 paso. Plegada, tamaño 0 | 2 | Muy caro |
 | Microrreactor (Microjet) | 3 | Facilitado 1 | 5 | Espionaje; rápido 3; piloto y un pasajero; se pliega a tamaño 0; cambia de color. Hay una versión de recreo sin Espionaje | 2 | Muy caro |
 | Coche aéreo (Air Car) | 4 | Facilitado 1 | 4 | Cuadricóptero de cuatro plazas; despega en vertical | 2 | Caro |
 | Convertible (Convertacar) | 4 | Facilitado 1 | 4 | Aerodeslizador o coche aéreo; cambiar de modo lleva un minuto, parado | 2 | Muy caro |
 | Acarreador qin (Qin Hauler) | 4 | — | 3 | Criatura viva de ocho miembros, 5 m de alto; todoterreno; carga; herramientas. Para colonias | 2 | Muy caro |
 | Calamar (Squidcraft) | 4 | — | 3 | Criatura viva qin de 10 m; sumergible; carga 1; herramientas. Modelo de 20 m: nivel 5, manejo dificultado 1, carga 2, exorbitante | 2 | Muy caro |
-| Explorador Upeo (Upeo Explorer) | 6 | Facilitado 1 | 6 / \[4\] | Blindaje 1; carga 2; compleja; casco teleportacional integrado; ocho camarotes y laboratorio; de 3 a 10 tripulantes; cañón láser | 2 | Exorbitante, con respaldo |
+| Explorador Upeo (Upeo Explorer) | 5 | Facilitado 1 | 6 / \[4\] | Armadura 1; carga 2; compleja; casco teleportacional integrado; ocho camarotes y laboratorio; de 3 a 10 tripulantes; cañón láser | 2 | Exorbitante, con respaldo |
 
 ### Bioaplicaciones civiles
 
@@ -899,20 +913,20 @@ Todas las naves militares de tamaño 3 o más llevan un casco teleportacional y 
 | Vehículo | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
 | Arnés de vuelo (Flight Harness) | 2 | Facilitado 1 | 4 | Dos reactores que se acoplan a un BioVARG, un MiniVARG o un uniforme de combate; solo con armadura de Ambiental 0 (temperatura) y blanda 2, porque el chorro quema. Compacto; rápido 2. Lleva a otra persona o un objeto de hasta tamaño 1 | Muy caro |
-| Hovertanque (Hovertank) | 7 | Dificultado 1 | 5 | Blindaje 3; aerodeslizador; carga 1 (20 soldados o seis VARG de tamaño 1); tripulación −1; rápido 3; cañón de bobinas, cañón láser, lanzamisiles | Exorbitante, con respaldo |
+| Hovertanque (Hovertank) | 4 | Dificultado 1 | 5 | Armadura 3; aerodeslizador; carga 1 (20 soldados o seis VARG de tamaño 1); tripulación −1; rápido 3; cañón de bobinas, cañón láser, lanzamisiles | Exorbitante, con respaldo |
 | Minirreactor supersónico de asalto (Supersonic Assault Minijet) | 4 | — | 6 | Despegue vertical; sigiloso 2, también camuflaje térmico y óptico en tierra; seis pasajeros o dos VARG de tamaño 1; cañón láser y lanzamisiles o lanzamisiles de fusión | Exorbitante, con respaldo |
 | Minirreactor supersónico (Supersonic Minijet) | 4 | — | 6 | Como el de asalto, pero desarmado; complejo | Exorbitante, con respaldo |
-| Transporte rápido de tropas (FTT) | 7 | Dificultado 2 | 5 | Blindaje 2; aerodeslizador sobre tierra y agua; carga 2 (200 soldados, 60 VARG de tamaño 1 o seis de tamaño 2); tripulación −1; cañón de bobinas, cañón láser, lanzamisiles | Exorbitante, con respaldo |
-| Manta de Orgotek | 6 | — (dificultado 1 sin formatear) | 5 | Submarino volador biotech; blindaje 1; triplíbico; carga 2; complejo; tripulación −1; cañón de bobinas, cañón láser, lanzamisiles. Ψ (Tolerancia 2) | Exorbitante, con respaldo |
-| Supertanque (Supertank) | 9 | Dificultado 1 | 3 | Blindaje 4; todoterreno; carga 1 (seis VARG de tamaño 1, casi siempre exploradores); tripulación −1; cañón de bobinas, cañón láser y lanzamisiles o lanzamisiles de fusión | Exorbitante, con respaldo |
-| Portavarg (VARG Carrier) | 6 | Dificultado 1 | 6 | Avión supersónico; blindaje 1; carga 2 (60 VARG de tamaño 1 o seis de tamaño 2), con compuertas propias: suelta todos sus VARG en un asalto; carabina láser, cañón de bobinas, lanzamisiles | Exorbitante, con respaldo |
+| Transporte rápido de tropas (FTT) | 5 | Dificultado 2 | 5 | Armadura 2; aerodeslizador sobre tierra y agua; carga 2 (200 soldados, 60 VARG de tamaño 1 o seis de tamaño 2); tripulación −1; cañón de bobinas, cañón láser, lanzamisiles | Exorbitante, con respaldo |
+| Manta de Orgotek | 5 | — (dificultado 1 sin formatear) | 5 | Submarino volador biotech; armadura 1; triplíbico; carga 2; complejo; tripulación −1; cañón de bobinas, cañón láser, lanzamisiles. Ψ (Tolerancia 2) | Exorbitante, con respaldo |
+| Supertanque (Supertank) | 5 | Dificultado 1 | 3 | Armadura 4; todoterreno; carga 1 (seis VARG de tamaño 1, casi siempre exploradores); tripulación −1; cañón de bobinas, cañón láser y lanzamisiles o lanzamisiles de fusión | Exorbitante, con respaldo |
+| Portavarg (VARG Carrier) | 5 | Dificultado 1 | 6 | Avión supersónico; armadura 1; carga 2 (60 VARG de tamaño 1 o seis de tamaño 2), con compuertas propias: suelta todos sus VARG en un asalto; carabina láser, cañón de bobinas, lanzamisiles | Exorbitante, con respaldo |
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Bombardero híbrido (Hybrid Bomber) | 7 | Facilitado 1 | 6 / \[4\] | Blindaje 2; híbrido; carga 1 (20 soldados, sin camarotes); tripulación −1; propulsores 1; cañón de bobinas, cañón láser, lanzamisiles de fusión | Exorbitante, con respaldo |
-| Nave de desembarco de VARG (VARG Dropship) | 8 | — | 6 / \[4\] | Blindaje 2; híbrida; carga 3 (60 VARG de tamaño 2 o 600 de tamaño 1; lo normal, 40 y 200); tripulación −3; propulsores 1; cápsulas de descenso orbital de un solo uso; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
-| Portanaves (Carrier) | 9 | Dificultado 2 | \[5\] | Blindaje 2; astrogación; carga 4; tripulación −3 (800 en total); 80 cazas híbridos, cuatro MEL y cuatro bombarderos; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
-| Crucero de batalla (Battlecruiser) | 11 | Dificultado 3 | \[5\] | Blindaje 3; astrogación; carga 4; tripulación −3 (800, con 100 soldados contra abordajes); 40 cazas híbridos, seis MEL y seis bombarderos; propulsores 2; carabina láser, cañón de bobinas, lanzamisiles de fusión | Exorbitante, con respaldo |
+| Bombardero híbrido (Hybrid Bomber) | 5 | Facilitado 1 | 6 / \[4\] | Armadura 2; híbrido; carga 1 (20 soldados, sin camarotes); tripulación −1; propulsores 1; cañón de bobinas, cañón láser, lanzamisiles de fusión | Exorbitante, con respaldo |
+| Nave de desembarco de VARG (VARG Dropship) | 6 | — | 6 / \[4\] | Armadura 2; híbrida; carga 3 (60 VARG de tamaño 2 o 600 de tamaño 1; lo normal, 40 y 200); tripulación −3; propulsores 1; cápsulas de descenso orbital de un solo uso; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
+| Portanaves (Carrier) | 7 | Dificultado 2 | \[5\] | Armadura 2; astrogación; carga 4; tripulación −3 (800 en total); 80 cazas híbridos, cuatro MEL y cuatro bombarderos; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
+| Crucero de batalla (Battlecruiser) | 8 | Dificultado 3 | \[5\] | Armadura 3; astrogación; carga 4; tripulación −3 (800, con 100 soldados contra abordajes); 40 cazas híbridos, seis MEL y seis bombarderos; propulsores 2; carabina láser, cañón de bobinas, lanzamisiles de fusión | Exorbitante, con respaldo |
 
 ### Armaduras nuevas
 
@@ -1099,24 +1113,24 @@ El suplemento *TC Spacecraft* (Tasty Bit) recoge naves de *Æon Expansion* y *Di
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Cazaaberrantes (Aberrant Buster) | 6 | Facilitado 1 | \[4\] | Poco más que un reactor, un motor y un cañón enorme, para cazar aberrantes y amenazas espaciales; la pionera es la A-5L Phoenix de Nova Starcraft (FSA). Blindaje 1; astrogación; militar; propulsores 1; cañón de bobinas, lanzamisiles de fusión o lanzaplasma | Exorbitante, con respaldo |
-| Rompedor de asteroides (Asteroid Breaker) | 5 | — | \[2\] | Minera pequeña y barata que opera desde una base o un acarreador. Blindaje 1; carga 1; astrogación limitada; herramientas; armamento 2; carabina láser, lanzamisiles | Exorbitante |
-| Recolector de asteroides (Asteroid Harvester) | 6 | — | 4 (así en el libro) | Minera independiente para recursos de calidad, como la Merwyn Adventurer 2. Blindaje 1; astrogación; carga 2; compleja; tripulación −1; herramientas; propulsores 1; carabina láser, carabina de red | Exorbitante, con respaldo |
-| Acarreador de asteroides (Asteroid Hauler) | 8 | Dificultado 2 | \[3\] | Carguero base de operaciones mineras; suele llevar cuatro rompedores y a veces refinería. La Naiad de ICE lleva armas; las Chariot de Singh Void Industries, no. Blindaje 1; astrogación; carga 4; tripulación −1 | Exorbitante, con respaldo |
-| Arrastrero de asteroides (Asteroid Trawler) | 6 | — | \[4\] | Despliega redes magnéticas de kilómetros para recoger gases ionizados. Blindaje 1; astrogación; carga 2; compleja; tripulación −1; propulsores 1; herramientas | Exorbitante |
+| Cazaaberrantes (Aberrant Buster) | 5 | Facilitado 1 | \[4\] | Poco más que un reactor, un motor y un cañón enorme, para cazar aberrantes y amenazas espaciales; la pionera es la A-5L Phoenix de Nova Starcraft (FSA). Armadura 1; astrogación; militar; propulsores 1; cañón de bobinas, lanzamisiles de fusión o lanzaplasma | Exorbitante, con respaldo |
+| Rompedor de asteroides (Asteroid Breaker) | 4 | — | \[2\] | Minera pequeña y barata que opera desde una base o un acarreador. Armadura 1; carga 1; astrogación limitada; herramientas; armamento 2; carabina láser, lanzamisiles | Exorbitante |
+| Recolector de asteroides (Asteroid Harvester) | 5 | — | 4 (así en el libro) | Minera independiente para recursos de calidad, como la Merwyn Adventurer 2. Armadura 1; astrogación; carga 2; compleja; tripulación −1; herramientas; propulsores 1; carabina láser, carabina de red | Exorbitante, con respaldo |
+| Acarreador de asteroides (Asteroid Hauler) | 7 | Dificultado 2 | \[3\] | Carguero base de operaciones mineras; suele llevar cuatro rompedores y a veces refinería. La Naiad de ICE lleva armas; las Chariot de Singh Void Industries, no. Armadura 1; astrogación; carga 4; tripulación −1 | Exorbitante, con respaldo |
+| Arrastrero de asteroides (Asteroid Trawler) | 5 | — | \[4\] | Despliega redes magnéticas de kilómetros para recoger gases ionizados. Armadura 1; astrogación; carga 2; compleja; tripulación −1; propulsores 1; herramientas | Exorbitante |
 | Biolanzadera (Bioshuttle) | 6 | — (dificultado 1 sin formatear) | 6 / \[3\] | Transporte biotech sin nada de hardtech, ni siquiera reactor; necesita mucha agua como masa de reacción. Creada por los perezistas de Far Nyumba. Carga 1; híbrida; robots de reparación. Ψ (Tolerancia 3) | Exorbitante |
-| Nave de salto clase Bundi (Bundi-class Jump Ship) | 8 | — (dificultado 1 sin formatear) | \[5\] | Solo Upeo wa Macho. Salta con casco teleportacional, no con Tesser. 200 personas entre tripulación y pasaje (600 en emergencia); muelles para dos fragatas biotech y dos transportes híbridos. Blindaje 1; astrogación; carga 3; compleja; tripulación −3; robots de reparación; propulsores 2; armamento 1; carabina láser. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
-| Fragata de escolta clase Chui (Chui-class Escort Frigate) | 8 | Facilitado 1 (— sin formatear) | 6 / \[5\] | Militar de Upeo, secreta y sin probar en combate; comparable a la Scarab de Orgotek. De 11 a 25 tripulantes. Pilotaje y artillería se formatean aparte; cada uno facilita 1 paso sus tareas (en Æon, +2 si el psion es teletransportador; en C2 queda igual). Blindaje 2; carga 2; tripulación −3; híbrida; militar; propulsores 2; carabina láser, lanzamisiles. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Nave de salto clase Bundi (Bundi-class Jump Ship) | 7 | — (dificultado 1 sin formatear) | \[5\] | Solo Upeo wa Macho. Salta con casco teleportacional, no con Tesser. 200 personas entre tripulación y pasaje (600 en emergencia); muelles para dos fragatas biotech y dos transportes híbridos. Armadura 1; astrogación; carga 3; compleja; tripulación −3; robots de reparación; propulsores 2; armamento 1; carabina láser. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Fragata de escolta clase Chui (Chui-class Escort Frigate) | 6 | Facilitado 1 (— sin formatear) | 6 / \[5\] | Militar de Upeo, secreta y sin probar en combate; comparable a la Scarab de Orgotek. De 11 a 25 tripulantes. Pilotaje y artillería se formatean aparte; cada uno facilita 1 paso sus tareas (en Æon, +2 si el psion es teletransportador; en C2 queda igual). Armadura 2; carga 2; tripulación −3; híbrida; militar; propulsores 2; carabina láser, lanzamisiles. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 | Nave de respuesta a crisis (CRV) | 5 | Facilitado 1 | \[6\] | Lleva deprisa a un equipo especialista, suministros de emergencia o evacuados; instalaciones médicas o de vigilancia punteras. Astrogación; carga 3; tripulación −1; propulsores 3 | Exorbitante, con respaldo |
-| Destructor (Destroyer) | 9 | Dificultado 1 | \[5\] | Escolta de gran potencia de fuego. Cuando hace dos o más ataques en una acción, da cobertura a otra nave a alcance inmediato hasta su siguiente acción. Blindaje 2; astrogación; carga 1; tripulación −3; militar; propulsores 2; armamento 2; carabina de flechettes, carabina láser, lanzaplasma, lanzamisiles de fusión | Exorbitante, con respaldo |
+| Destructor (Destroyer) | 7 | Dificultado 1 | \[5\] | Escolta de gran potencia de fuego. Cuando hace dos o más ataques en una acción, da cobertura a otra nave a alcance inmediato hasta su siguiente acción. Armadura 2; astrogación; carga 1; tripulación −3; militar; propulsores 2; armamento 2; carabina de flechettes, carabina láser, lanzaplasma, lanzamisiles de fusión | Exorbitante, con respaldo |
 | Fragata modular (Modular Frigate) | 6 | — | \[4\] | La Pathfinder de Offworld Enterprises (astilleros de Venus). Tres puntos de etiqueta libres para comprar etiquetas, subirlas o quitar la de tripulación; se reasignan en una semana (una historia), o en unos días (una sesión) en dique. Reparar o evaluar sus daños se dificulta 1 paso. En combate suele llevar blindaje y militar; de transporte, propulsores y carga. Astrogación; tripulación −1; carga 1; propulsores 1 | Exorbitante, con respaldo |
 | Transporte omnifibio (Omniphibian Transport) | 5 | — | 5 / \[4\]; 3 en el agua | Vuela, navega por el espacio y se sumerge; la Selkie de Sirena Industries (Oceanía). Motores caprichosos, casco frágil, piezas caras. Astrogación; carga 2; tripulación −1; triplíbico; propulsores 1 | Exorbitante, con respaldo |
-| Transporte planetario qin (Qin Planetary Transport) | 7 | — | 6 / \[5\] | Disco de biotech vivo, rápido y maniobrable; lleva pasaje y carga o sirve de lanzadera a las naves qin. Blindaje 1; carga 3; híbrido; vivo; propulsores 2 | Exorbitante, con respaldo |
-| Nave estelar qin (Qin Starship) | 10 | Dificultado 2 | \[6\] | Casco vivo de dos kilómetros con motor gravitomagnético: viaja entre estrellas cerca de la velocidad de la luz sin masa de reacción. Miles de pasajeros hibernando, mucha carga y hasta tres transportes planetarios. Blindaje 2; astrogación; carga 5; compleja; tripulación −3; viva; propulsores 3; armamento 1; carabina láser | Exorbitante, con respaldo |
+| Transporte planetario qin (Qin Planetary Transport) | 6 | — | 6 / \[5\] | Disco de biotech vivo, rápido y maniobrable; lleva pasaje y carga o sirve de lanzadera a las naves qin. Armadura 1; carga 3; híbrido; vivo; propulsores 2 | Exorbitante, con respaldo |
+| Nave estelar qin (Qin Starship) | 8 | Dificultado 2 | \[6\] | Casco vivo de dos kilómetros con motor gravitomagnético: viaja entre estrellas cerca de la velocidad de la luz sin masa de reacción. Miles de pasajeros hibernando, mucha carga y hasta tres transportes planetarios. Armadura 2; astrogación; carga 5; compleja; tripulación −3; viva; propulsores 3; armamento 1; carabina láser | Exorbitante, con respaldo |
 | Nave de reconocimiento (Reconnaissance Vessel) | 5 | Facilitado 1 | 6 / \[4\] | Paramilitar, sigilosa y autosuficiente; la única es la Banji Peregrine, hecha para que la Æon Trinity busque colonias perdidas. Tripulación −1; híbrida; sigilosa 2; propulsores 1; armamento 1; carabina láser | Exorbitante, con respaldo |
-| Desguazadora (Salvager) | 6 | Dificultado 1 | \[4\] | Transporte civil con herramientas de desguace, como la Merwyn SD-Gamma; mala para el combate, buena para sabotajes y «accidentes». Blindaje 1; astrogación; carga 2; tripulación −1; herramientas; propulsores 1; armamento 1; vibrohoja de escala nave | Exorbitante, con respaldo |
+| Desguazadora (Salvager) | 5 | Dificultado 1 | \[4\] | Transporte civil con herramientas de desguace, como la Merwyn SD-Gamma; mala para el combate, buena para sabotajes y «accidentes». Armadura 1; astrogación; carga 2; tripulación −1; herramientas; propulsores 1; armamento 1; vibrohoja de escala nave | Exorbitante, con respaldo |
 | Nave científica (Science Vessel) | 6 | Dificultado 2 | \[4\] | Sensores, sondas, microfábricas, laboratorios; líder: la serie Vulcan de L-B. Con sus instalaciones, las tareas de una habilidad (enigmas, medicina, ciencia o tecnología) se facilitan 1 paso y admiten proyectos mayores (en Æon, +1 de Escala); cambiarla exige reformarla en dique. Astrogación; carga 3; tripulación −1; herramientas; propulsores 1; armamento 1; carabina láser | Exorbitante, con respaldo |
-| Nave exploradora militar (Scout) | 7 | — | \[5\] | Vanguardia de reconocimiento militar; su fuerza es evitar el combate. Blindaje 1; astrogación; compleja 1; ordenador 1; tripulación −2; militar; sigilosa 2; propulsores 2; cañón de bobinas, carabina láser | Exorbitante, con respaldo |
+| Nave exploradora militar (Scout) | 6 | — | \[5\] | Vanguardia de reconocimiento militar; su fuerza es evitar el combate. Armadura 1; astrogación; compleja 1; ordenador 1; tripulación −2; militar; sigilosa 2; propulsores 2; cañón de bobinas, carabina láser | Exorbitante, con respaldo |
 | Prospectora (Surveyor) | 5 | Facilitado 1 | \[4\] | Civil, ligera y discreta, como la Banji Owl. Las tareas del puesto de navegante se facilitan 1 paso, y los campos (asteroides, escombros) que atraviesa la dificultan 1 paso menos. Astrogación; carga 1; propulsores 1 | Exorbitante |
 | Velero estelar (Windjammer) | 7 | — | \[4\] | Crucero de lujo de la UAN, con velas solares, jardines hidropónicos y peceras; delicado, pero con seguridad propia. Si su dueño lo luce ante contactos a los que eso impresione, sus tareas con ellos se facilitan 1 paso. Antirrobo 1; astrogación; carga 3; tripulación −2; propulsores 1; armamento 1; carabina láser | Exorbitante, con respaldo |
 
@@ -1364,7 +1378,7 @@ Los nombres de fabricante y modelo se dejan como en el original. Las armas psi n
 
 ## Flotas espaciales (Endless Frontiers)
 
-*Endless Frontiers Volume One* (Onyx Path, 2019) trae etiquetas de nave nuevas, la tecnología espacial de Nippon, tres sistemas de armas de nave, perfiles genéricos de flota y naves con nombre propio. Todo va pasado con las reglas de vehículos de arriba (nivel = tamaño + 2 + blindaje).
+*Endless Frontiers Volume One* (Onyx Path, 2019) trae etiquetas de nave nuevas, la tecnología espacial de Nippon, tres sistemas de armas de nave, perfiles genéricos de flota y naves con nombre propio. Todo va pasado con las reglas de vehículos de arriba (nivel = tamaño + 2; el blindaje es Armadura).
 
 ### Etiquetas nuevas de nave
 
@@ -1401,36 +1415,36 @@ Son etiquetas y armas a la vez: no ocupan ni necesitan Militar ni Armamento.
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Acorazado (Battleship) | 11 | Dificultado 3 | \[3\] | Blindaje 3; astrogación; carga 4; ordenador; tripulación −3; militar; armamento 2; carabina láser, dos cañones de bobinas, lanzamisiles | Exorbitante, con respaldo |
-| Crucero (Cruiser) | 11 | Dificultado 2 | \[5\] | Blindaje 3; astrogación; carga 2; ordenador; tripulación −3; militar; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
-| Fragata (Frigate) | 8 | Dificultado 1 | \[5\] | Blindaje 1; astrogación; carga 3; ordenador; tripulación −3; militar; defensa puntual 1; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
-| Destructor (Destroyer) | 8 | Dificultado 1 | \[4\] | Blindaje 1; astrogación; carga 2; ordenador; tripulación −3; militar; defensa puntual 1; propulsores 1; armamento 2; carabina láser, dos cañones de bobinas, lanzamisiles | Exorbitante, con respaldo |
-| Portanaves (Carrier) | 9 | Dificultado 3 | \[3\] | Blindaje 2; astrogación; mando y control; ordenador; tripulación −3; hangares 4; militar; defensa puntual 1; cañón de bobinas, lanzamisiles | Exorbitante, con respaldo |
-| Corbeta (Corvette) | 7 | Facilitado 1 | \[5\] | Blindaje 1; astrogación; ordenador; tripulación −2; propulsores 2; militar; armamento 2; carabina láser, cañón de bobinas, dos lanzamisiles | Exorbitante, con respaldo |
-| Cañonera (Gunboat) | 7 | Facilitado 1 | \[4\] | Blindaje 2; astrogación; ordenador; tripulación −1; militar; cañón de raíles; propulsores 1; torpedos 1; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
-| Caza híbrido (Hybrid Fighter) | 5 | Facilitado 1 | 6 / \[4\] | Blindaje 1; ordenador; híbrido; militar; propulsores 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
+| Acorazado (Battleship) | 8 | Dificultado 3 | \[3\] | Armadura 3; astrogación; carga 4; ordenador; tripulación −3; militar; armamento 2; carabina láser, dos cañones de bobinas, lanzamisiles | Exorbitante, con respaldo |
+| Crucero (Cruiser) | 8 | Dificultado 2 | \[5\] | Armadura 3; astrogación; carga 2; ordenador; tripulación −3; militar; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
+| Fragata (Frigate) | 7 | Dificultado 1 | \[5\] | Armadura 1; astrogación; carga 3; ordenador; tripulación −3; militar; defensa puntual 1; propulsores 2; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
+| Destructor (Destroyer) | 7 | Dificultado 1 | \[4\] | Armadura 1; astrogación; carga 2; ordenador; tripulación −3; militar; defensa puntual 1; propulsores 1; armamento 2; carabina láser, dos cañones de bobinas, lanzamisiles | Exorbitante, con respaldo |
+| Portanaves (Carrier) | 7 | Dificultado 3 | \[3\] | Armadura 2; astrogación; mando y control; ordenador; tripulación −3; hangares 4; militar; defensa puntual 1; cañón de bobinas, lanzamisiles | Exorbitante, con respaldo |
+| Corbeta (Corvette) | 6 | Facilitado 1 | \[5\] | Armadura 1; astrogación; ordenador; tripulación −2; propulsores 2; militar; armamento 2; carabina láser, cañón de bobinas, dos lanzamisiles | Exorbitante, con respaldo |
+| Cañonera (Gunboat) | 5 | Facilitado 1 | \[4\] | Armadura 2; astrogación; ordenador; tripulación −1; militar; cañón de raíles; propulsores 1; torpedos 1; carabina láser, cañón de bobinas | Exorbitante, con respaldo |
+| Caza híbrido (Hybrid Fighter) | 4 | Facilitado 1 | 6 / \[4\] | Armadura 1; ordenador; híbrido; militar; propulsores 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
 
 ### Naves con nombre propio
 
 | Nave | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Fragata médica clase Nightingale | 8 | Facilitado 1 (— sin formatear) | 6 / \[3\] | Hospital y centro de rescate de la Orden Esculapia, hecho con la Æon Trinity. Aterriza por sí misma, pero necesita teletransporte para volver a órbita; la orden la está adaptando al Tesser con Orgotek y los Qin. Blindaje 1; carga 1; ordenador; tripulación −3; híbrida; médico 3; sin armas. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Fragata médica clase Nightingale | 7 | Facilitado 1 (— sin formatear) | 6 / \[3\] | Hospital y centro de rescate de la Orden Esculapia, hecho con la Æon Trinity. Aterriza por sí misma, pero necesita teletransporte para volver a órbita; la orden la está adaptando al Tesser con Orgotek y los Qin. Armadura 1; carga 1; ordenador; tripulación −3; híbrida; médico 3; sin armas. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 | Lanzadera de emergencias clase Sparrow | 5 | — | 6 / \[3\] | Transporte híbrido con un punto de Carga cambiado por Médico; el otro suele llevar todoterrenos ambulancia. Carga 1; ordenador; híbrida; médico 1 | Exorbitante, con respaldo |
 | Todoterreno de emergencias (Emergency Response ATV) | 4 | Facilitado 1 (— sin formatear) | 3 | Todoterreno; ordenador; rápido 1; médico 1. Ψ (Tolerancia 3) | Exorbitante |
-| Nave de desembarco clase Orca (Orca-class Troop Drop Ship) | 5 | Facilitado 1 (— sin formatear) | 7 / \[3\] | De las Legiones: entra en la atmósfera más rápido y más empinada que casi nada. Su carne biotech disipa el calor con Equilibrio (Termokinesis) y se regenera sin parar, así que consume muchos nutrientes. Blindaje 1; ordenador; rápido 1; híbrida; mantenimiento −1; militar; sistema noético 2 (Equilibrio); cañón de bobinas, lanzamisiles. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Nave de desembarco clase Orca (Orca-class Troop Drop Ship) | 4 | Facilitado 1 (— sin formatear) | 7 / \[3\] | De las Legiones: entra en la atmósfera más rápido y más empinada que casi nada. Su carne biotech disipa el calor con Equilibrio (Termokinesis) y se regenera sin parar, así que consume muchos nutrientes. Armadura 1; ordenador; rápido 1; híbrida; mantenimiento −1; militar; sistema noético 2 (Equilibrio); cañón de bobinas, lanzamisiles. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 | Carguero civil clase Mule | 6 | — | \[3\] | Barato y muy personalizable; el más visto en las rutas comerciales. Sin armas ni blindaje de serie. Astrogación; ordenador; carga 3; tripulación −1 | Exorbitante |
-| Acorazado clase Beijing | 10 | Dificultado 2 | \[3\] | Buque insignia y portanaves de flota. Blindaje 2; astrogación; carga 1; mando y control; compleja; ordenador; tripulación −3; militar; armamento 3; dos carabinas láser y dos lanzamisiles de escala 6, y dos cañones de bobinas de escala 3 | Exorbitante, con respaldo |
-| Fragata furtiva clase Yokai (Nippon) | 6 | Facilitado 2 | \[5\] | Blindaje 1; astrogación; compleja; tripulación −2; militar; ordenador nihonjin; maniobrable nihonjin 1; sigilosa nihonjin 2; propulsores nihonjin 2; torpedos 2 (dos tubos y una bahía de recarga); carabina láser, lanzamisiles. Nippon no la vende | Exorbitante, con respaldo |
-| Portanaves de mando clase Fūjin (Nippon) | 7 | Facilitado 1 | \[3\] | Más pequeño que otros portanaves; lleva 40 cazas Tanuki y hace de cebo mientras atacan las Yokai. Blindaje 1; astrogación; mando y control; compleja; tripulación −3; hangares 3; militar; ordenador nihonjin; sigiloso nihonjin 2; defensa puntual 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
-| Caza clase Tanuki (Nippon) | 5 | Facilitado 2 | \[4\] | Solo para el vacío. Blindaje 1; astrogación; militar; ordenador nihonjin; maniobrable nihonjin 1; propulsores nihonjin 1; torpedos 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
-| Cápsula de abordaje clase Tick (Tick-class Breach Pod) | 7 | — | \[2\] | Motores, guiado, asientos para el equipo de asalto y armas para abrir cascos; soporte vital de uno o dos días. Blindaje 3; carga 1; ordenador; astrogación limitada; militar; carabina láser, cañón de bobinas | Exorbitante |
-| Corbeta clase Mulga | 6 | Facilitado 1 | \[5\] | Patrulla entre planetas; puestos de control repartidos que exigen seis tripulantes. Blindaje 1; astrogación; ordenador; tripulación −2; propulsores 2; militar; armamento 1; carabina láser y lanzamisiles de escala 3, cañones de bobinas de escala 2 | Exorbitante, con respaldo |
-| Corbeta clase Workhorse | 6 | Facilitado 1 (— sin formatear) | \[5\] | Primera nave de Columbian BioSystems, versión biotech de la Mulga: un solo tripulante basta, con sitio para diez. Blindaje 1; astrogación; ordenador; propulsores 2; militar; armamento 1; mismas armas que la Mulga. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
-| Cañonera clase Wasp | 6 | Facilitado 1 (— sin formatear) | \[4\] | Construida alrededor de un cañón de raíles; dos tripulantes, con soporte vital para cuatro durante semanas. Blindaje 1; astrogación; ordenador; tripulación −1; propulsores 1; militar; cañón de raíles; torpedos 1. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Acorazado clase Beijing | 8 | Dificultado 2 | \[3\] | Buque insignia y portanaves de flota. Armadura 2; astrogación; carga 1; mando y control; compleja; ordenador; tripulación −3; militar; armamento 3; dos carabinas láser y dos lanzamisiles de escala 6, y dos cañones de bobinas de escala 3 | Exorbitante, con respaldo |
+| Fragata furtiva clase Yokai (Nippon) | 5 | Facilitado 2 | \[5\] | Armadura 1; astrogación; compleja; tripulación −2; militar; ordenador nihonjin; maniobrable nihonjin 1; sigilosa nihonjin 2; propulsores nihonjin 2; torpedos 2 (dos tubos y una bahía de recarga); carabina láser, lanzamisiles. Nippon no la vende | Exorbitante, con respaldo |
+| Portanaves de mando clase Fūjin (Nippon) | 6 | Facilitado 1 | \[3\] | Más pequeño que otros portanaves; lleva 40 cazas Tanuki y hace de cebo mientras atacan las Yokai. Armadura 1; astrogación; mando y control; compleja; tripulación −3; hangares 3; militar; ordenador nihonjin; sigiloso nihonjin 2; defensa puntual 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
+| Caza clase Tanuki (Nippon) | 4 | Facilitado 2 | \[4\] | Solo para el vacío. Armadura 1; astrogación; militar; ordenador nihonjin; maniobrable nihonjin 1; propulsores nihonjin 1; torpedos 1; carabina láser, lanzamisiles | Exorbitante, con respaldo |
+| Cápsula de abordaje clase Tick (Tick-class Breach Pod) | 4 | — | \[2\] | Motores, guiado, asientos para el equipo de asalto y armas para abrir cascos; soporte vital de uno o dos días. Armadura 3; carga 1; ordenador; astrogación limitada; militar; carabina láser, cañón de bobinas | Exorbitante |
+| Corbeta clase Mulga | 5 | Facilitado 1 | \[5\] | Patrulla entre planetas; puestos de control repartidos que exigen seis tripulantes. Armadura 1; astrogación; ordenador; tripulación −2; propulsores 2; militar; armamento 1; carabina láser y lanzamisiles de escala 3, cañones de bobinas de escala 2 | Exorbitante, con respaldo |
+| Corbeta clase Workhorse | 5 | Facilitado 1 (— sin formatear) | \[5\] | Primera nave de Columbian BioSystems, versión biotech de la Mulga: un solo tripulante basta, con sitio para diez. Armadura 1; astrogación; ordenador; propulsores 2; militar; armamento 1; mismas armas que la Mulga. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Cañonera clase Wasp | 5 | Facilitado 1 (— sin formatear) | \[4\] | Construida alrededor de un cañón de raíles; dos tripulantes, con soporte vital para cuatro durante semanas. Armadura 1; astrogación; ordenador; tripulación −1; propulsores 1; militar; cañón de raíles; torpedos 1. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
 | Supercarguero clase Naiad | 8 | Dificultado 3 | \[3\] | De ICE, el mayor transporte de la humanidad: con el armazón extendido es más largo que un Leviatán. El manejo empeora cuanta más carga lleve. Astrogación; ordenador; sobrecarga 6; sin armas | Exorbitante, con respaldo |
-| Windjammer de Nkumbe Industries | 10 | Dificultado 1 | \[3\] | Crucero de lujo de la UAN, muy armado y blindado aunque parezca frágil. Blindaje 3; astrogación; carga 3; ordenador; tripulación −3; armamento 2; carabina láser, cañón de bobinas. Es otra versión del velero estelar de *TC Spacecraft* | Exorbitante, con respaldo |
-| Windjammer Explorer de Nkumbe Industries | 8 | — | \[3\] | Primer crucero de lujo interestelar, con casco teleportacional. Su sistema noético (Perikinesis) mantiene escudos cinéticos y de energía de escala 5 alrededor de la nave. Blindaje 1; astrogación; carga 3; ordenador; tripulación −3; sistema noético 2; armamento 2; carabina láser, cañón de bobinas. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
-| Crucero de batalla LSV Odin (Legiones) | 11 | Dificultado 3 | \[5\] | Antigua nave de la ONU de la guerra aberrante, regalada a las Legiones; hoy, primer destino de la 7.ª Legión. Blindaje 3; astrogación; carga 1; ordenador; mando y control; tripulación −3; hangares 3; mantenimiento −1; militar; propulsores 2; carabina láser, cañón de bobinas, lanzamisiles de fusión | Exorbitante, con respaldo |
+| Windjammer de Nkumbe Industries | 7 | Dificultado 1 | \[3\] | Crucero de lujo de la UAN, muy armado y blindado aunque parezca frágil. Armadura 3; astrogación; carga 3; ordenador; tripulación −3; armamento 2; carabina láser, cañón de bobinas. Es otra versión del velero estelar de *TC Spacecraft* | Exorbitante, con respaldo |
+| Windjammer Explorer de Nkumbe Industries | 7 | — | \[3\] | Primer crucero de lujo interestelar, con casco teleportacional. Su sistema noético (Perikinesis) mantiene escudos cinéticos y de energía de escala 5 alrededor de la nave. Armadura 1; astrogación; carga 3; ordenador; tripulación −3; sistema noético 2; armamento 2; carabina láser, cañón de bobinas. Ψ (Tolerancia 3) | Exorbitante, con respaldo |
+| Crucero de batalla LSV Odin (Legiones) | 8 | Dificultado 3 | \[5\] | Antigua nave de la ONU de la guerra aberrante, regalada a las Legiones; hoy, primer destino de la 7.ª Legión. Armadura 3; astrogación; carga 1; ordenador; mando y control; tripulación −3; hangares 3; mantenimiento −1; militar; propulsores 2; carabina láser, cañón de bobinas, lanzamisiles de fusión | Exorbitante, con respaldo |
 
 ## Equipo de Mission Report: Nidavellir
 
@@ -1465,10 +1479,10 @@ El capítulo 4 de *Mission Report: Nidavellir* (págs. 30–35) trae equipo de D
 
 | Vehículo | Nivel | Manejo | Velocidad | Notas | Precio |
 | --- | --- | --- | --- | --- | --- |
-| Soldado antropoide Nippon (dron) | 6 | — | 2 | Dron humanoide de tamaño 1. Blindaje 3; todo terreno 1; ordenador; militar; fuerte. Lleva el armamento de infantería de Nippon. Más fuerte y duro que un humano, pero no improvisa sin órdenes directas | Muy caro |
-| NIV Ryōma (fragata clase Hogo-Sha) | 8 | Facilitado 1 | \[5\] | Patrulla de espacio profundo de Nippon, botada en 2122. Blindaje 1; astrogación; carga 4; compleja; tripulación −3; mantenimiento −3; militar; ordenador nihonjin 1; sigilosa nihonjin 1; propulsores nihonjin 2. Cañón de raíles a proa, cañón de bobinas de escala 3 y láser de escala 5 | Exorbitante, con respaldo |
+| Soldado antropoide Nippon (dron) | 3 | — | 2 | Dron humanoide de tamaño 1. Armadura 3; todo terreno 1; ordenador; militar; fuerte. Lleva el armamento de infantería de Nippon. Más fuerte y duro que un humano, pero no improvisa sin órdenes directas | Muy caro |
+| NIV Ryōma (fragata clase Hogo-Sha) | 7 | Facilitado 1 | \[5\] | Patrulla de espacio profundo de Nippon, botada en 2122. Armadura 1; astrogación; carga 4; compleja; tripulación −3; mantenimiento −3; militar; ordenador nihonjin 1; sigilosa nihonjin 1; propulsores nihonjin 2. Cañón de raíles a proa, cañón de bobinas de escala 3 y láser de escala 5 | Exorbitante, con respaldo |
 | NEV Wayfarer | 8 | — | \[5\] | Nave de casi 2 km, sin terminar, basada en planos nova. Astrogación; carga 3; compleja; ordenador; supraciencia 3; propulsores 3; armamento 2. Dos lanzaplasmas de escala 6, láseres de escala 3 de defensa puntual y un cañón de ondas gravitatorias de escala 8 que tarda en recargar y puede devastar un planeta. Su motor FTL es tecnología Q y solo funciona con un nova: así alcanzaría 600 veces la velocidad de la luz. Las cifras suponen todos los sistemas operativos | No disponible |
-| Robot de guerra clase Ogun (DeVries) | 9 | Facilitado 1 | 3 | Robot humanoide nova de 2055, más grande que cualquier VARG. Blindaje 3; todo terreno; compleja; ordenador; militar; supraciencia 3; herramientas 1 (manos). Su piloto automático es de nivel 3. Hace hazañas de fuerza, también cuerpo a cuerpo, a Escala 5. Armas: vainas de misiles «Pacificador» en los hombros (Escala 4), láseres de pulsos «Lightshow» en los antebrazos (Escala 3), contra infantería y vehículos, y el cañón de fuerza cuántica «Pax Vehementi» del pecho (Escala 7), que perfora montañas. Mejor como recurso argumental o como chatarra inservible | No disponible |
+| Robot de guerra clase Ogun (DeVries) | 6 | Facilitado 1 | 3 | Robot humanoide nova de 2055, más grande que cualquier VARG. Armadura 3; todo terreno; compleja; ordenador; militar; supraciencia 3; herramientas 1 (manos). Su piloto automático es de nivel 3. Hace hazañas de fuerza, también cuerpo a cuerpo, a Escala 5. Armas: vainas de misiles «Pacificador» en los hombros (Escala 4), láseres de pulsos «Lightshow» en los antebrazos (Escala 3), contra infantería y vehículos, y el cañón de fuerza cuántica «Pax Vehementi» del pecho (Escala 7), que perfora montañas. Mejor como recurso argumental o como chatarra inservible | No disponible |
 
 ## Cifras en 2123
 
@@ -1523,10 +1537,10 @@ Estas cifras del C2 duplican equipo que ya está en este documento, así que no 
 - **Agentes:** 4 dados = nivel 2 y 6 dados = nivel 3.
 - **Aumentos grandes:** 1 punto de recurso por cada • del rasgo de Æon.
 - **Vehículos:**
-  - Nivel = Tamaño + 2 + Blindaje.
+  - Nivel = Tamaño + 2; el blindaje pasa a Armadura, como en la Cypher GM's Guide (p. 82). Partes, daño, maniobras y choques, también de la guía (pp. 79–84).
   - Las armas montadas hacen +4 de daño contra personas.
   - Una diferencia de Velocidad vale 1 paso en las persecuciones.
-- **Drones:** nivel por tamaño, de 1 a 4, más el blindaje.
+- **Drones:** nivel por tamaño, de 1 a 4; el blindaje es Armadura, como la de un PNJ.
 - **Prometheus Unbound:** los dados de un Señuelo (5) son nivel 3; Memoria fotográfica es entrenamiento en recordar; la Enfermería móvil copia el camión de carga. El Knowbus no tiene velocidad en el libro.
 - **Æon Expansion, capítulo 2:** los rasgos de la cibernética cuestan 1 punto de recurso por •; el Copiloto da habilidades entrenadas (no hay puntos de habilidad en C2); los estados de daño de la cibernética pasan a fallo, avería y apagado con los obstáculos de la tabla de conversión. En la supraciencia noética, el nivel de fabricación (rango + 2) es mío, y como +1 y +2 de Mejora valen igual en C2, «todos los Modos de una Aptitud facilitados 1 paso» queda mejor que «un Modo facilitado 1 paso» al mismo rango: se respeta el libro.
 - **Æon Expansion, capítulo 3:** las armas de VARG cuentan como pesadas (6) y la escala VARG y la fuerza extrema suman +5, una Escala (+4, como Arma pesada) más +1 de Mejora. Un VARG es un vehículo con pista de heridas propia, que recibe las heridas como un PJ. Las maniobras (stunts) pasan a ser opciones que se declaran y dificultan 1 paso la tirada. La espuma de construcción tiene de nivel su protección blanda + dura. Las bombas dron parten de arma media. La Tolerancia del Mercurio es 4 en el libro aunque su regla daría 5; la de la funda de púas cuesta ••• en la tabla y •• en el texto: uso la tabla.

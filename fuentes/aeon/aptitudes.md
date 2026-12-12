@@ -85,9 +85,10 @@ Los niveles de efecto son el equivalente de los éxitos sobrantes de Æon: compr
 
 Como en C2, los personajes jugadores reciben heridas y los PNJ pierden salud. Cuando una habilidad habla de una cosa y el objetivo es de la otra:
 
-- **«X de daño» contra un personaje jugador**, por ejemplo el poder de un psion enemigo, es una herida según la tabla de C2: de 1 a 4 de daño, leve; de 5 a 8, moderada; 9 o más, grave.
+- **«X de daño» contra un personaje jugador** depende de quién ataca. Si es otro personaje jugador (un psion bajo control mental, por ejemplo), es una herida según la tabla de la Cypher GM's Guide (p. 51): de 1 a 3 de daño, leve; de 4 a 7, moderada; 8 o más, grave. Si es un PNJ, como un psion enemigo, hiere según su nivel y no según el poder o el arma (pp. 71 y 156): leve de nivel 1 a 3, moderada de 4 a 7 y grave desde 8; el DJ puede subir o bajar un paso si el ataque lo justifica. La misma tabla de 1–3, 4–7 y 8+ convierte el daño en puntos de los PNJ de Æon (p. 155). El daño que desborda una reserva sigue la tabla del CCR (1–4, 5–8, 9+).
 - **Una herida contra un PNJ** son 3 de daño si es leve, 6 si es moderada y 9 si es grave: 3 por cada paso de gravedad, como en el documento de referencia de Cypher 2026.
 - **«X de daño menos» para un personaje jugador** quiere decir que la herida baja 1 paso de gravedad.
+- **Efectos que sufre un personaje jugador** (control mental, Mandato, Poseer, Fallo nervioso y parecidos de un psion o un Aberrante enemigo): su duración y cómo librarse siguen la Cypher GM's Guide (pp. 26–27). Los rápidos, de asaltos, se rompen con una tarea o una defensa cada asalto; los cortos, de hasta una hora, con una recuperación de diez minutos o más sin descanso; los largos, con varias de una hora o más; los catastróficos, con defensas que solo se pueden intentar tras cada recuperación. Si el poder fija su propia duración (NM × duración), el personaje puede librarse antes así.
 
 ### Actitud
 
@@ -189,7 +190,7 @@ El tipo Psiónico queda fuera porque sus habilidades duplican las de los focos p
 Se usan las habilidades de ciencia ficción del CCR, con estos cambios:
 
 - **Pilotaje** cubre cualquier vehículo, nave o maquinaria pesada: absorbe conducción, pilotaje de naves espaciales y manejo de maquinaria pesada.
-- **Latrocinio (larceny)** reúne abrir cerraduras y robar bolsillos.
+- **Latrocinio (larceny)** reúne abrir cerraduras y robar bolsillos. Las cerraduras electrónicas, casi todas en 2123, se abren con piratería informática, como dice la Cypher GM's Guide (p. 24); latrocinio queda para las mecánicas.
 - **Geología** absorbe minería, **cuidado de animales** absorbe montar y **física** absorbe astronomía.
 - **Arte (art)** sustituye a edición: crear obras (escribir, componer, pintar, diseñar, hacer cine). Interpretación sigue siendo actuar ante público.
 - Desaparecen **saber mágico** (en Trinity no hay magia), **soltura en gravedad cero** (queda como familiaridad o rasgo), **orientación** (la cubren percepción, supervivencia, pilotaje y el equipo) e **identificar** (pega en fantasía, no aquí).
@@ -1574,7 +1575,7 @@ Convertidos de los ejemplos de Æon. Las cifras salen de la tabla de arquetipos;
 - Comprometer un efecto: los puntos de Psi gastados quedan comprometidos y el efecto dura hasta que los retires, como en Æon.
 - Se desarrollan el modo creativo y moldear la Aptitud.
 - Las opciones de efecto de las habilidades se compran con niveles de efecto, aparte del Esfuerzo: 1 Psi cada uno, hasta el NM del Modo. El +3 al daño sigue siendo Esfuerzo, como en C2.
-- Los personajes jugadores reciben heridas y los PNJ, daño, con las equivalencias de «Heridas y daño».
+- Los personajes jugadores reciben heridas y los PNJ, daño, con las equivalencias de «Heridas y daño», ajustadas a la Cypher GM's Guide: un PNJ hiere según su nivel, y el daño en puntos contra un PJ usa la tabla de 1–3, 4–7 y 8+. Los efectos persistentes sobre un PJ siguen las duraciones de la guía.
 - La Ventaja Psi es una sola para toda la Aptitud (empieza en 0 y se sube con el +1 de Ventaja del tipo o con avances), no por Modo.
 - Contra un Aberrante, la dificultad de cualquier poder psi es su Corrupción, como en Æon.
 - De cada Modo auxiliar solo se tiene la fila 1.
@@ -1600,7 +1601,7 @@ Convertidos de los ejemplos de Æon. Las cifras salen de la tabla de arquetipos;
 - **Habilidades de género:** Conducto psíquico y Compromiso duradero, que en el original tienen dos niveles, se dividen en una habilidad de rango 3 y otra de rango 6.
 - **Beneficios de orden:** Ayuda misteriosa da un seguidor de nivel 2; Acceso a bioware da una pieza, y dos desde el rango 4.
 - **Disfunción:** he omitido el Impulso (*Momentum*) que da el original al usar otros Modos.
-- **Tipos****:** la selección es mía. Los nombres en español son los del glosario del creador de personajes.
+- **Tipos:** la selección es mía. Los nombres en español son los del glosario del creador de personajes.
 - **Heridas contra PNJ:** la equivalencia 3/6/9 sale del documento de referencia de Cypher 2026 (los PNJ reciben 3 de daño menos por cada paso que baja una herida, y dos heridas moderadas equivalen a 6 de daño). El documento no da una tabla cerrada; la he extendido a los tres pasos.
 - **Contactos y recursos:** C2 no da puntos de recurso al crear el personaje; los 3 iniciales son un premio del DJ que el reglamento permite, para acercarse a lo que dan las Sendas de Æon al empezar.
 - **Opciones de orden de Prometheus Unbound:** el reparto entre habilidad de género, entrenamiento y puntos de recurso es mío, según lo que hace cada rasgo. También lo es el coste en puntos (1 por cada • de Æon). Los tres niveles de Fan al-Basira se agrupan en dos habilidades capacitadoras, de rango 3 y 6.
