@@ -43,7 +43,7 @@ for title,body in top:
             continue
         if h.startswith('Fila 6'):
             nm=re.sub(r'^Fila 6 · ','',h); nm=re.sub(r',\s*solo trascendentes\s*$','',nm); es,en=split_en(nm)
-            txt=re.split(r'(?m)^&#91;embedded content',b)[0]
+            txt=re.split(r'(?m)^(?:&#91;embedded content|\*Diagram:)',b)[0]
             txt=re.sub(r'(?ms)^El poder de fila 7.*?(\n\n|\Z)','',txt)  # el de fila 7 es de proxies
             for c,mo in enumerate(f['modes']):
                 aid=f'{fid}-{c}-6'

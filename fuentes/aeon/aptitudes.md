@@ -85,7 +85,7 @@ Los niveles de efecto son el equivalente de los éxitos sobrantes de Æon: compr
 
 Como en C2, los personajes jugadores reciben heridas y los PNJ pierden salud. Cuando una habilidad habla de una cosa y el objetivo es de la otra:
 
-- **«X de daño» contra un personaje jugador** depende de quién ataca. Si es otro personaje jugador (un psion bajo control mental, por ejemplo), es una herida según la tabla de la Cypher GM's Guide (p. 51): de 1 a 3 de daño, leve; de 4 a 7, moderada; 8 o más, grave. Si es un PNJ, como un psion enemigo, hiere según su nivel y no según el poder o el arma (pp. 71 y 156): leve de nivel 1 a 3, moderada de 4 a 7 y grave desde 8; el DJ puede subir o bajar un paso si el ataque lo justifica. La misma tabla de 1–3, 4–7 y 8+ convierte el daño en puntos de los PNJ de Æon (p. 155). El daño que desborda una reserva sigue la tabla del CCR (1–4, 5–8, 9+).
+- **«X de daño» contra un personaje jugador** depende de quién ataca. Si es otro personaje jugador (un psion bajo control mental, por ejemplo), es una herida según la tabla de la Cypher GM's Guide (p. 51): de 1 a 3 de daño, leve; de 4 a 7, moderada; 8 o más, grave. Si es un PNJ, como un psion enemigo, hiere según su nivel y no según el poder o el arma (pp. 71 y 156): leve de nivel 1 a 3, moderada de 4 a 7 y grave desde 8; el DJ puede subir o bajar un paso si el ataque lo justifica. Los arquetipos de Aberrante ya siguen esta regla: su daño en puntos solo cuenta contra otros PNJ. El daño que desborda una reserva sigue la tabla del CCR (1–4, 5–8, 9+).
 - **Una herida contra un PNJ** son 3 de daño si es leve, 6 si es moderada y 9 si es grave: 3 por cada paso de gravedad, como en el documento de referencia de Cypher 2026.
 - **«X de daño menos» para un personaje jugador** quiere decir que la herida baja 1 paso de gravedad.
 - **Efectos que sufre un personaje jugador** (control mental, Mandato, Poseer, Fallo nervioso y parecidos de un psion o un Aberrante enemigo): su duración y cómo librarse siguen la Cypher GM's Guide (pp. 26–27). Los rápidos, de asaltos, se rompen con una tarea o una defensa cada asalto; los cortos, de hasta una hora, con una recuperación de diez minutos o más sin descanso; los largos, con varias de una hora o más; los catastróficos, con defensas que solo se pueden intentar tras cada recuperación. Si el poder fija su propia duración (NM × duración), el personaje puede librarse antes así.
@@ -463,7 +463,7 @@ Al usar una habilidad de ese Modo, puedes pagar 1 Psi más para una de estas opc
 
 El poder de fila 7 de la Clarividencia, Destino (Destiny), solo lo tienen los proxies.
 
-&#91;embedded content: Clarividente · 3 Modos × 6 filas\]
+*Diagram: Tres columnas, una por Modo: cada habilidad abre la de debajo (Clarividente · 3 Modos × 6 filas)*
 
 Las columnas no se cruzan: para llegar a Omnisciencia hay que tener las cuatro habilidades de Psicolocalización anteriores, o forzar el Modo.
 
@@ -580,7 +580,7 @@ Hay un Dominio cinético por Modo, al final de cada columna, y cada uno se coge 
 
 El poder de fila 7 de la Psicokinesis, Bloqueo subcuántico (Subquantum Lock), solo lo tienen los proxies.
 
-&#91;embedded content: Psicokinético · 3 Modos × 6 filas\]
+*Diagram: Psicokinesis: tres columnas, una por Modo (Psicokinético · 3 Modos × 6 filas)*
 
 ## Biokinesis: equivalencias
 
@@ -694,7 +694,7 @@ Hay un Moldeador de carne por Modo, al final de cada columna, y cada uno se coge
 
 El poder de fila 7 de la Biokinesis, Clon (Clone), solo lo tienen los proxies.
 
-&#91;embedded content: Biokinético · 3 Modos × 6 filas\]
+*Diagram: Biokinesis: tres columnas, una por Modo (Biokinético · 3 Modos × 6 filas)*
 
 ## Electrokinesis: equivalencias
 
@@ -824,7 +824,7 @@ Hay un Dominio espectral por Modo, al final de cada columna, y cada uno se coge 
 
 El poder de fila 7 de la Electrokinesis, Computación subcuántica (Subquantum Computing), solo lo tienen los proxies.
 
-&#91;embedded content: Electrokinético · 3 Modos × 6 filas\]
+*Diagram: Electrokinesis: tres columnas, una por Modo (Electrokinético · 3 Modos × 6 filas)*
 
 ## Cuantakinesis: equivalencias
 
@@ -966,7 +966,7 @@ Hay una Armonía noética por Modo, al final de cada columna, y cada una se coge
 
 El poder de fila 7 de la Cuantakinesis, Apagado (Shutdown), solo lo tienen los proxies.
 
-&#91;embedded content: Cuantakinético · 3 Modos × 6 filas\]
+*Diagram: Cuantakinesis: tres columnas, una por Modo (Cuantakinético · 3 Modos × 6 filas)*
 
 ## Telepatía: equivalencias
 
@@ -1099,7 +1099,7 @@ Hay un Mentalista por Modo, al final de cada columna, y cada uno se coge por sep
 
 El poder de fila 7 de la Telepatía, Vida astral (Astral Life), solo lo tienen los proxies.
 
-&#91;embedded content: Telépata · 3 Modos × 6 filas\]
+*Diagram: Telepatía: tres columnas, una por Modo (Telépata · 3 Modos × 6 filas)*
 
 ## Teletransporte: equivalencias
 
@@ -1216,7 +1216,7 @@ Hay un Dominio espacial por Modo, al final de cada columna, y cada uno se coge p
 
 El poder de fila 7 del Teletransporte, Singularidad (Singularity), solo lo tienen los proxies.
 
-&#91;embedded content: Teletransportador · 3 Modos × 6 filas\]
+*Diagram: Teletransporte: tres columnas, una por Modo (Teletransportador · 3 Modos × 6 filas)*
 
 ## Vitakinesis: equivalencias
 
@@ -1337,7 +1337,7 @@ Hay una Fuerza vital por Modo, al final de cada columna, y cada una se coge por 
 
 El poder de fila 7 de la Vitakinesis, Sobrecarga (Overcharge), solo lo tienen los proxies.
 
-&#91;embedded content: Vitakinético · 3 Modos × 6 filas\]
+*Diagram: Vitakinesis: tres columnas, una por Modo (Vitakinético · 3 Modos × 6 filas)*
 
 ## Modo creativo y Moldear la Aptitud
 
